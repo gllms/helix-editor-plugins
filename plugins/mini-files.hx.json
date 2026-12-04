@@ -1,0 +1,5 @@
+{
+  "description": "Column file explorer with preview and edit-to-manipulate, a port of mini.files",
+  "repository": "Kratosgado/mini-files.hx",
+  "tags": ["file-explorer", "files", "ui", "navigation", "cog"]
+}

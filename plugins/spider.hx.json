@@ -1,0 +1,5 @@
+{
+  "description": "Subword w/e/b motions (camelCase, snake_case, kebab-case), a port of nvim-spider",
+  "repository": "Kratosgado/spider.hx",
+  "tags": ["motions", "navigation", "vim", "cog"]
+}
